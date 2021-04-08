@@ -1,4 +1,4 @@
-Well Correlation is one of the basic ways that geologist interpret well data. Knowing what layers of rock are connected helps with the understanding of ground water flow, mining, oil and gas development, CO2 storage, and geothermal prospecting. 
+Well Correlation is one of the basic ways that geologist interpret well data. Knowing what layers of rock are connected helps with the understanding of ground water flow, mining, oil and gas development, CO2 storage, and geothermal prospecting.
 
 
 If we can look at an outcrop, it is much easier to trace out how one layer of rock is correlated across the face. Most of the information is there to be seen.
@@ -14,7 +14,7 @@ well log suites: http://www.sepmstrata.org/page.aspx?&pageid=167&3
 
 
 
-Videos of software and methods:
-gptsoft example: https://www.youtube.com/watch?v=jBu0UzurAGQ
-dug technology example: https://www.youtube.com/watch?v=OEZnAr2IKVI
-opendTect example: https://www.youtube.com/watch?v=zjJJOIb1a48
+Videos of software and methods:<br>
+gptsoft example: https://www.youtube.com/watch?v=jBu0UzurAGQ<br>
+dug technology example: https://www.youtube.com/watch?v=OEZnAr2IKVI<br>
+opendTect example: https://www.youtube.com/watch?v=zjJJOIb1a48<br>
