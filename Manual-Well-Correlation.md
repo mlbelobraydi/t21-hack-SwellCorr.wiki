@@ -11,6 +11,9 @@ Unfortunately, in most cases the rocks we are interested in are in the ground. S
 [AAPG Wiki: Depth and Thickness Conversion](https://wiki.aapg.org/Depth_and_thickness_conversion) <br>
 [AAPG Wiki: Wireline log calibration and correlation](https://wiki.aapg.org/Lithofacies_and_environmental_analysis_of_clastic_depositional_systems#Wireline_log_calibration_and_correlation) <br><br>
 
+[Geophysical Well Correlation Google Search](https://www.google.com/search?q=geophysical+well+correlation&client=ms-android-huawei-rev1&prmd=ivmn&source=lnms&tbm=isch&sa=X&ved=2ahUKEwja64m3kunvAhWLwzgGHYxIC48Q_AUoAXoECAIQAQ&biw=360&bih=606&dpr=3#imgrc=ZIDNZ9ci72uQrM)<br>
+[Wireline Well Correlation Google Search](https://www.google.com/search?q=wireline+well+correlation&tbm=isch&ved=2ahUKEwiOmuPm_YHwAhXPVawKHY7mDY4Q2-cCegQIABAA&oq=wireline+well+correlation&gs_lcp=CgNpbWcQAzoGCAAQBxAeOgQIABBDOgIIADoGCAAQCBAeOgQIABAYUMCCAViNnAFg5Z4BaAFwAHgAgAFwiAGnBpIBAzcuMpgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=_Rl5YM6nMM-rsQWOzbfwCA&bih=606&biw=360&client=ms-android-huawei-rev1&prmd=ivmn)<br><br>
+
 Videos of software and methods:<br>
 gptsoft example: https://www.youtube.com/watch?v=jBu0UzurAGQ<br>
 dug technology example: https://www.youtube.com/watch?v=OEZnAr2IKVI<br>
