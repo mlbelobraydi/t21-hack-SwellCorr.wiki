@@ -7,7 +7,7 @@ Unfortunately, in most cases the rocks we are interested in are in the ground. S
 
 [The "art" of well log correlation: practical tips and other musings](https://www.linkedin.com/pulse/art-well-log-correlation-practical-tips-other-musings-boyan-vakarelov) <br><br>
 
-[AAPG Wiki: Cross sections](https://wiki.aapg.org/Cross_section)
+[AAPG Wiki: Cross sections](https://wiki.aapg.org/Cross_section)<br>
 [AAPG Wiki: Depth and Thickness Conversion](https://wiki.aapg.org/Depth_and_thickness_conversion) <br><br>
 
 Videos of software and methods:<br>
